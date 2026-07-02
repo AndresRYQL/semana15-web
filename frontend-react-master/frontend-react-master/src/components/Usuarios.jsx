@@ -66,23 +66,29 @@ function Usuarios() {
               <div class="card-body">
                 <h5 class="card-title text-center">Crear Usuario</h5>
                  <form onSubmit={handleSubmit}>
-                    <div class="mb-3">
-                      <label for="disabledTextInput" class="form-label">Usuario</label>
-                      <input type="text" 
-                      value={nombre} 
-                      onChange={e => setNombre(e.target.value)} 
-                      placeholder="Nombre" 
-                      id="disabledTextInput" class="form-control" placeholder="Usuario"/>
+                    <div className="mb-3">
+                      <label htmlFor="disabledTextInput" className="form-label">Usuario</label>
+                      <input
+                        type="text"
+                        value={nombre}
+                        onChange={e => setNombre(e.target.value)}
+                        placeholder="Usuario"
+                        id="disabledTextInput"
+                        className="form-control"
+                      />
                     </div>
-                    <div class="mb-3">
-                      <label for="disabledTextInput" class="form-label">Correo</label>
-                      <input type="email" 
-                      value={email} 
-                      onChange={e => setEmail(e.target.value)} 
-                      placeholder="Email" 
-                      id="disabledTextInput" class="form-control" placeholder="email"/>
+                    <div className="mb-3">
+                      <label htmlFor="disabledTextInput" className="form-label">Correo</label>
+                      <input
+                        type="email"
+                        value={email}
+                        onChange={e => setEmail(e.target.value)}
+                        placeholder="Email"
+                        id="disabledTextInput"
+                        className="form-control"
+                      />
                     </div>
-                    <button type="submit" class="btn btn-primary">Submit</button>
+                    <button type="submit" className="btn btn-primary">Submit</button>
                 </form>
               </div>
             </div>
