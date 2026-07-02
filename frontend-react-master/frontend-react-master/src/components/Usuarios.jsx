@@ -13,17 +13,26 @@ export default function UniversityList() {
   return (
     <div style={{ padding: "20px" }}>
       <h2>Universidades de Peru</h2>
-
-      <ul>
-        {universities.map((uni, i) => (
-          <li key={i}>
-            <h3>{uni.name}</h3>
-            <a href={uni.web_pages?.[0]} target="_blank" rel="noreferrer">
-              Web
-            </a>
-          </li>
-        ))}
-      </ul>
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Sitio web</th>
+            </tr>
+          </thead>
+          <tbody>
+            {universities.map((uni, i) => (
+              <tr key={i}>
+                <td>{uni.name}</td>
+                <td>
+                  <a href={uni.web_pages?.[0]} target="_blank" rel="noreferrer">
+                    Web
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
     </div>
   );
 }
