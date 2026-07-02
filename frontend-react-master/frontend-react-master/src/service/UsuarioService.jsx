@@ -1,7 +1,9 @@
-import axios from "axios";
+const BASE_URL = "https://universities.hipolabs.com/search";
 
-const API_URL = "http://localhost:8080/api/usuarios";
+export async function getUniversitiesByCountry(country = "Peru") {
+  const res = await fetch(`${BASE_URL}?country=${country}`);
 
-export const listarUsuarios = () => axios.get(API_URL);
-export const crearUsuario = (usuario) => axios.post(API_URL, usuario);
-export const eliminarUsuario = (id) => axios.delete(`${API_URL}/${id}`);
+  if (!res.ok) throw new Error("Error fetching universities");
+
+  return res.json();
+}
