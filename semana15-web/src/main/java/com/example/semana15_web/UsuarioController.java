@@ -6,7 +6,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/usuarios")
 
-public class UsuarioController npm{
+public class UsuarioController {
 
     @Autowired
     private UsuarioRepository usuarioRepository;
